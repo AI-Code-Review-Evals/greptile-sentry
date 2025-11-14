@@ -100,7 +100,7 @@
     "prism-sentry": "^1.0.2",
     "process": "^0.11.10",
     "prop-types": "^15.6.0",
-    "qrcode.react": "^1.0.1",
+    "qrcode.react": "^4.2.0",
     "query-string": "7.0.0",
     "react": "17.0.2",
     "react-autosize-textarea": "7.1.0",
