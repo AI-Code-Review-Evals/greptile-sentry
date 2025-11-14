@@ -132,7 +132,7 @@
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
-    "@babel/plugin-transform-react-jsx-source": "^7.12.13",
+    "@babel/plugin-transform-react-jsx-source": "^7.27.1",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.4.2",
     "@sentry/node": "6.4.0",
     "@size-limit/preset-small-lib": "^4.10.2",
